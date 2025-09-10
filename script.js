@@ -30,6 +30,4 @@ function showTestimonial() {
 }
 setInterval(showTestimonial, 4000);
 
-  function toggleMenu() {
-    document.getElementById("navLinks").classList.toggle("active");
-  }
+  
