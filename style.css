@@ -255,3 +255,57 @@ footer {
   .portfolio-grid{grid-template-columns:1fr}
   .portfolio-item img{height:160px}
 }
+/* Hamburger hidden by default */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  color: #004aad;
+  cursor: pointer;
+}
+
+/* Default (Desktop) */
+.hamburger {
+  display: none; /* hide hamburger on large screens */
+}
+
+/* Mobile Only */
+@media(max-width:768px){
+  .hamburger {
+    display: block; /* show hamburger on phones/tablets */
+    font-size: 1.8rem;
+    color: #004aad;
+    cursor: pointer;
+  }
+
+  .nav-links {
+    display: none; /* hide nav links by default */
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    width: 200px;
+  }
+  .nav-links.active {
+    display: flex; /* show links when hamburger is clicked */
+  }
+  .nav-links a {
+    padding: 0.5rem 1rem;
+    color: #004aad;
+  }
+}
+
+@media(max-width:600px){
+  .about-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .about-img img {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+  }
+}

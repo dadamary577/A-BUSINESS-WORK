@@ -29,3 +29,7 @@ function showTestimonial() {
   index = (index + 1) % testimonials.length;
 }
 setInterval(showTestimonial, 4000);
+
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+  }
